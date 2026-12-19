@@ -396,7 +396,7 @@ It's a bad idea for variety of reasons. Firstly, it completely pollutes codebase
 
 Not sure what else to add, cause typing this feels like an awkward silence, I'm stuck deciding between "sue me for having an opinion" and weird post-ironic "tadaaaaa" :D
 
-Anyways, shout out to Simba from Lion King.
+Anyways, shout out to Simba from Lion King, Scooby Doo and Inspector Gadget (namely the original series - i.e. Simba from Lion King 1, original 1969 Hanna-Barbera "Scooby Doo, Where are you" and original 1983 series Inspector Gadget)
 
 But on a srs note, if someone happens to use this at any point (which I would be honestly surprised) feel free to submit feature request and all that stuff
 
