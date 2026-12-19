@@ -374,7 +374,6 @@ const createInputStepValidatorFn = (
         };
       },
     )
-    // @ts-expect-error idk wtf this shit should work, enumerated all options
     .exhaustive();
   return result;
 };
