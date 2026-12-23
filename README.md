@@ -392,7 +392,9 @@ TBD
 
 TLDR, radical lazyness. In age where AI does all the shit for engineer, I decided to go to extreme and be lazy even to the point of not typing prompts. Surely, LLM user can offload a lot of what user has to type with LLM skills, etc. On the other hand, with respect to reactiveness and human versatility, I (personally) reached conclusion, that assemblying a skill for everything is a bad idea.
 
-It's a bad idea from my perspective for variety of reasons. Firstly, it completely pollutes codebase, to the point of not being able to manage that many LLM skills. Overusing skills also potentially causes a lot of useless agentic detours. Last but not least, skills are project-bound, i.e. their use is strictly tied to codebases. `templater` strives to provide freedom, with respect to decoupling what LLMs can achieve and codebases. In other words, if you recognize one pattern in certain project, you don't have to tie any encountered concept from coding journey to a project and rely on LLM to infer it from pile of markdown. It could be useful when aspiring for thinking in abstractions, rather than resorting with everything to cognitive offload. Or it could be useful when using LLMs efficiently in any other use than software projects.. cuz you know.. not everything is supposed to be about code, noamsayin.. So long-story short, I made this..
+It's a bad idea from my perspective for variety of reasons. Firstly, it completely pollutes codebase, to the point of not being able to manage that many LLM skills. Overusing skills also potentially causes a lot of useless agentic detours. Last but not least, skills are project-bound, i.e. their use is strictly tied to codebases. `templater` strives to provide freedom, with respect to decoupling codebases from what LLMs can perform or can be customized to perform. In other words, if you recognize one pattern in certain project, you don't have to tie any encountered concept from coding journey to a project and rely on LLM to infer it from pile of markdown.
+
+It's an abstract framework shipped with more efficient "cached" thinking. `templater` workspace acts as a cache for ideas / operations, where the cache is buffer between end user who types LLM prompt and prompt textarea, where the prompt is and sent to corresponding API. `templater` workflows, resemble operations that are ready to be performed asap, however the added value for end user, is not having to go through painful process of articulation, or composing the prompt from scratch, in any kind of manner. If there's a viable record that LLM managed to infer something once, then it can be re-used. I expect this to be useful for people who see benefit in DRY engineering principle and potential applicability in their day-to-day ops, namely prompt typing. Alternatively, it could be useful for pimping LLM use in any other area than software projects.. cuz you know.. not everything is supposed to be about code, noamsayin.. So long-story short, I made this..
 
 Not sure what else to add, cause typing this feels like an awkward silence, I'm stuck deciding between "sue me for having an opinion" and weird post-ironic "tadaaaaa" :D
 
@@ -406,5 +408,5 @@ But on a srs note, if someone happens to use this at any point (which I would be
 - lazy-loading + dynamic terms
 - nested workflows
 - refactor to some better runtime than `bun` (chosen for proof-of-concept purposes)
-- `vim` keybindings + probably other session engines than `inquirer`
+- `vim` keybindings + probably other UI framework than `inquirer`
 - \+ probably more stuff..
